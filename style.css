@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #7cb5fc;
+}
+
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    background: rgb(141, 88, 240);
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.options button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.options button:hover {
+    background: #69afff;
+}
+
+.hidden {
+    display: none;
+}
